@@ -1,0 +1,7 @@
+Analysis,Estimate,Lower 95% CI,Upper 95% CI,Scale
+Unadjusted weighted mean difference in grade score,0.158,0.074,0.243,Grade-score points (0-4)
+Adjusted weighted linear model,0.22,0.136,0.305,Grade-score points (0-4)
+IPTW-weighted linear model,0.224,0.133,0.315,Grade-score points (0-4)
+Adjusted logistic model: high grades,1.428,1.422,1.433,Odds ratio
+Adjusted logistic model: school-problem contact,0.963,0.959,0.967,Odds ratio
+Adjusted logistic model: repeated grade,1.012,1.007,1.018,Odds ratio

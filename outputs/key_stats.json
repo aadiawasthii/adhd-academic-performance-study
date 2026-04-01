@@ -1,0 +1,16 @@
+{
+  "analytic_n": 7881,
+  "weighted_medication_prevalence": 54.969146443663895,
+  "mean_diff_grade_score": 0.15794632204092673,
+  "mean_diff_ci_low": 0.07417317759756041,
+  "mean_diff_ci_high": 0.24251537773089596,
+  "adjusted_grade_beta": 0.2203830242869279,
+  "adjusted_grade_ci_low": 0.13554973391105601,
+  "adjusted_grade_ci_high": 0.3052163146627998,
+  "adjusted_grade_p": 3.54930709739574e-07,
+  "iptw_grade_beta": 0.22388946580421656,
+  "iptw_grade_ci_low": 0.13304903875797885,
+  "iptw_grade_ci_high": 0.3147298928504543,
+  "high_grade_no_med": 47.330871683063855,
+  "high_grade_med": 52.953421989192094
+}

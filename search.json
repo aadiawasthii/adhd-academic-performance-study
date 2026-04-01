@@ -1,0 +1,79 @@
+[
+  {
+    "objectID": "appendix.html",
+    "href": "appendix.html",
+    "title": "Appendix",
+    "section": "",
+    "text": "Data Appendix\nThis project uses the 2022 and 2023 National Survey of Children’s Health (NSCH) topical public-use files released by the U.S. Census Bureau (U.S. Census Bureau 2025b, 2025d). The project code attempts to download the official Stata files automatically and extract the topical .dta file needed for analysis.\nIf the automatic download step ever fails because the Census Bureau changes a filename, the manual fallback is simple:\n\nDownload the official STATA data file for 2022 and 2023 from the Census dataset pages.\nPut the downloaded .zip files in data/raw/.\nOr extract the .dta files into data/raw/2022/ and data/raw/2023/.\nRe-run quarto render.\n\n\n\nVariable Selection Rationale\nThe paper focuses on variables that directly support the research question and that are clearly documented in the NSCH topical variable lists (U.S. Census Bureau 2025a, 2025c). The retained variables cover:\n\ncurrent attention-deficit/hyperactivity disorder,\ncurrent medication use for attention-deficit/hyperactivity disorder,\nparent-reported grades,\nschool-problem contact,\ngrade repetition,\nmissed school days,\nage, sex, race, caregiver education, disorder severity, and selected psychiatric/learning comorbidities.\n\n\n\nSuggested Future Extensions\nA stronger follow-up paper could add one or more of the following:\n\na benchmark comparison using another public dataset that includes academic-performance proxies,\ndesign-based variance estimation in specialized survey software,\nstate-level subgroup analyses,\nor a literature-synthesis section comparing public-data estimates with within-person registry studies such as Marcus and Durkin (2011) and Lu et al. (2017) (Marcus and Durkin 2011; Lu et al. 2017).\n\n\n\n\n\n\nReferences\n\nLu, Yi, Arvid Sjolander, Martin Cederlof, et al. 2017. “Association Between Medication Use and Performance on Higher Education Entrance Tests in Individuals with Attention-Deficit/Hyperactivity Disorder.” JAMA Psychiatry 74 (8): 815–22. https://doi.org/10.1001/jamapsychiatry.2017.1472.\n\n\nMarcus, Steven C., and Maureen Durkin. 2011. “Stimulant Adherence and Academic Performance in Urban Youth with Attention-Deficit/Hyperactivity Disorder.” Journal of the American Academy of Child and Adolescent Psychiatry 50 (5): 480–89. https://doi.org/10.1016/j.jaac.2011.02.007.\n\n\nU.S. Census Bureau. 2025a. 2022 National Survey of Children’s Health: Topical Variable List. Technical documentation PDF. https://www2.census.gov/programs-surveys/nsch/technical-documentation/codebook/2022-NSCH-Topical-Variable-List.pdf.\n\n\nU.S. Census Bureau. 2025b. 2022 NSCH Data Release. Census.gov data release page. https://www.census.gov/programs-surveys/nsch/data/datasets/nsch2022.html.\n\n\nU.S. Census Bureau. 2025c. 2023 National Survey of Children’s Health: Topical Variable List. Technical documentation PDF. https://www2.census.gov/programs-surveys/nsch/technical-documentation/codebook/2023-NSCH-Topical-Variable-List.pdf.\n\n\nU.S. Census Bureau. 2025d. 2023 NSCH Data Release. Census.gov data release page. https://www.census.gov/programs-surveys/nsch/data/datasets/nsch2023.html."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Prescription Medication Use and Academic Performance Among Children With Current Attention-Deficit/Hyperactivity Disorder",
+    "section": "",
+    "text": "Background: Attention-deficit/hyperactivity disorder is associated with lower academic performance, yet the extent to which medication use corresponds to improved educational outcomes remains unsettled in the literature (Marcus and Durkin 2011; Lu et al. 2017; Jangmo et al. 2019; Pelham et al. 2022).\nObjective: To evaluate whether current prescription medication use is associated with higher academic performance among U.S. school-aged children with current attention-deficit/hyperactivity disorder, and to estimate the magnitude of that association.\nData and design: This study pooled the 2022 and 2023 National Survey of Children’s Health public-use files in accordance with official multi-year weighting guidance (U.S. Census Bureau 2025b, 2025e, 2025g). The analytic sample included 7,881 children aged 6–17 years with current attention-deficit/hyperactivity disorder and conventional letter-grade reporting.\nMain exposure: Current medication use for attention-deficit/hyperactivity disorder.\nPrimary outcome: Parent-reported grades transformed to a 0–4 grade-score scale. Secondary outcomes included high grades, school-problem contact, extended absence, and grade repetition.\nResults: The weighted prevalence of current medication use in the pooled analytic sample was 55.0%. In unadjusted weighted comparisons, current medication use was associated with a 0.16-point higher grade score (95% CI 0.07 to 0.24). In the adjusted weighted linear model, the estimated association was 0.22 grade-score points (95% CI 0.14 to 0.31, p = &lt;0.001).\nConclusions: In this nationally representative public-use survey sample of children with current attention-deficit/hyperactivity disorder, current medication use was associated with modestly higher academic performance. The cross-sectional design does not permit causal inference, but the direction of the association is broadly consistent with several prior studies of educational outcomes during medicated or adherent periods."
+  },
+  {
+    "objectID": "index.html#abstract",
+    "href": "index.html#abstract",
+    "title": "Prescription Medication Use and Academic Performance Among Children With Current Attention-Deficit/Hyperactivity Disorder",
+    "section": "",
+    "text": "Background: Attention-deficit/hyperactivity disorder is associated with lower academic performance, yet the extent to which medication use corresponds to improved educational outcomes remains unsettled in the literature (Marcus and Durkin 2011; Lu et al. 2017; Jangmo et al. 2019; Pelham et al. 2022).\nObjective: To evaluate whether current prescription medication use is associated with higher academic performance among U.S. school-aged children with current attention-deficit/hyperactivity disorder, and to estimate the magnitude of that association.\nData and design: This study pooled the 2022 and 2023 National Survey of Children’s Health public-use files in accordance with official multi-year weighting guidance (U.S. Census Bureau 2025b, 2025e, 2025g). The analytic sample included 7,881 children aged 6–17 years with current attention-deficit/hyperactivity disorder and conventional letter-grade reporting.\nMain exposure: Current medication use for attention-deficit/hyperactivity disorder.\nPrimary outcome: Parent-reported grades transformed to a 0–4 grade-score scale. Secondary outcomes included high grades, school-problem contact, extended absence, and grade repetition.\nResults: The weighted prevalence of current medication use in the pooled analytic sample was 55.0%. In unadjusted weighted comparisons, current medication use was associated with a 0.16-point higher grade score (95% CI 0.07 to 0.24). In the adjusted weighted linear model, the estimated association was 0.22 grade-score points (95% CI 0.14 to 0.31, p = &lt;0.001).\nConclusions: In this nationally representative public-use survey sample of children with current attention-deficit/hyperactivity disorder, current medication use was associated with modestly higher academic performance. The cross-sectional design does not permit causal inference, but the direction of the association is broadly consistent with several prior studies of educational outcomes during medicated or adherent periods."
+  },
+  {
+    "objectID": "index.html#exposure",
+    "href": "index.html#exposure",
+    "title": "Prescription Medication Use and Academic Performance Among Children With Current Attention-Deficit/Hyperactivity Disorder",
+    "section": "3.1 Exposure",
+    "text": "3.1 Exposure\nThe main exposure was current medication use for attention-deficit/hyperactivity disorder, measured by NSCH item K2Q31D: “Is this child CURRENTLY taking medication for ADD or ADHD?” (U.S. Census Bureau 2025d, 2025a). The analytic sample was restricted to respondents with current attention-deficit/hyperactivity disorder based on K2Q31B (U.S. Census Bureau 2025d, 2025a)."
+  },
+  {
+    "objectID": "index.html#outcomes",
+    "href": "index.html#outcomes",
+    "title": "Prescription Medication Use and Academic Performance Among Children With Current Attention-Deficit/Hyperactivity Disorder",
+    "section": "3.2 Outcomes",
+    "text": "3.2 Outcomes\nThe primary outcome was grades received in school (GRADES), recorded as mostly A’s through mostly D’s or lower (U.S. Census Bureau 2025d, 2025a). To make the main effect easier to interpret, grades were transformed into a 0–4 grade-score scale, with higher values representing stronger academic performance. Secondary outcomes were defined as follows:\n\nHigh grades, defined as mostly A’s or mostly A’s and B’s.\nSchool-problem contact (K7Q04R_R), indicating whether the school contacted the household one or more times about academic or school-related problems (U.S. Census Bureau 2025d, 2025a).\nGrade repetition (REPEATED), indicating whether the child had ever repeated a grade since starting kindergarten (U.S. Census Bureau 2025d, 2025a).\nExtended absence, defined as 11 or more missed school days in the past year because of illness or injury (K7Q02R_R) (U.S. Census Bureau 2025d, 2025a)."
+  },
+  {
+    "objectID": "index.html#covariates",
+    "href": "index.html#covariates",
+    "title": "Prescription Medication Use and Academic Performance Among Children With Current Attention-Deficit/Hyperactivity Disorder",
+    "section": "3.3 Covariates",
+    "text": "3.3 Covariates\nAdjusted models included child age, sex, race, attention-deficit/hyperactivity disorder severity, receipt of behavioral treatment for attention-deficit/hyperactivity disorder, current learning disability, current depression, current anxiety, caregiver education, and survey year. These variables were chosen to capture demographic background, clinical complexity, co-occurring educational risk, and household educational context."
+  },
+  {
+    "objectID": "index.html#analytic-sample-summary",
+    "href": "index.html#analytic-sample-summary",
+    "title": "Prescription Medication Use and Academic Performance Among Children With Current Attention-Deficit/Hyperactivity Disorder",
+    "section": "5.1 Analytic sample summary",
+    "text": "5.1 Analytic sample summary\n\n\n\n\n\n\n\n\n\ngroup\nunweighted_n\nweighted_population\nmean_grade_score\npct_high_grade\npct_school_problem_contact\npct_repeated_grade\npct_missed_11plus\n\n\n\n\n0\nNo medication\n3148\n2285658.05\n2.320\n47.331\n46.380\n13.060\n15.182\n\n\n1\nCurrent medication\n4733\n2790101.94\n2.478\n52.953\n53.934\n13.918\n12.343\n\n\n\n\n\n\n\nWeighted descriptive results suggest that children currently taking medication had a somewhat higher average grade score and a higher prevalence of high grades than children not currently taking medication. At the same time, the medicated group also appears to carry greater clinical complexity on several indicators, which strengthens the case for adjusted modeling rather than a purely descriptive reading of the data."
+  },
+  {
+    "objectID": "index.html#baseline-characteristics",
+    "href": "index.html#baseline-characteristics",
+    "title": "Prescription Medication Use and Academic Performance Among Children With Current Attention-Deficit/Hyperactivity Disorder",
+    "section": "5.2 Baseline characteristics",
+    "text": "5.2 Baseline characteristics\n\n\n\n\n\n\n\n\n\nCharacteristic\nNo medication\nCurrent medication\n\n\n\n\n0\nAge, weighted mean\n12.589\n12.271\n\n\n1\nMale\n64.428\n65.092\n\n\n2\nWhite\n73.070\n74.639\n\n\n3\nSevere ADHD\n5.185\n16.906\n\n\n4\nReceived behavioral treatment\n34.105\n52.082\n\n\n5\nCurrent learning disability\n35.794\n35.123\n\n\n6\nCurrent depression\n16.469\n22.212\n\n\n7\nCurrent anxiety\n37.395\n44.135\n\n\n8\nCaregiver bachelor's degree or higher\n43.062\n46.409"
+  },
+  {
+    "objectID": "index.html#primary-outcome-grade-distribution-and-adjusted-grade-score-difference",
+    "href": "index.html#primary-outcome-grade-distribution-and-adjusted-grade-score-difference",
+    "title": "Prescription Medication Use and Academic Performance Among Children With Current Attention-Deficit/Hyperactivity Disorder",
+    "section": "5.3 Primary outcome: grade distribution and adjusted grade-score difference",
+    "text": "5.3 Primary outcome: grade distribution and adjusted grade-score difference\n\n\n\n\n\n\n\n\n\n\n\nAnalysis\nEstimate\nLower 95% CI\nUpper 95% CI\nScale\n\n\n\n\n0\nUnadjusted weighted mean difference in grade s...\n0.158\n0.074\n0.243\nGrade-score points (0-4)\n\n\n1\nAdjusted weighted linear model\n0.220\n0.136\n0.305\nGrade-score points (0-4)\n\n\n2\nIPTW-weighted linear model\n0.224\n0.133\n0.315\nGrade-score points (0-4)\n\n\n3\nAdjusted logistic model: high grades\n1.428\n1.422\n1.433\nOdds ratio\n\n\n4\nAdjusted logistic model: school-problem contact\n0.963\n0.959\n0.967\nOdds ratio\n\n\n5\nAdjusted logistic model: repeated grade\n1.012\n1.007\n1.018\nOdds ratio\n\n\n\n\n\n\n\n\n\nThe primary weighted linear model estimated a 0.22-point difference in grade score associated with current medication use after covariate adjustment, with a 95% confidence interval from 0.14 to 0.31. The IPTW robustness model produced a similarly directed estimate, suggesting that the main result is not explained solely by the observed baseline differences reflected in the descriptive comparisons."
+  },
+  {
+    "objectID": "index.html#secondary-outcomes",
+    "href": "index.html#secondary-outcomes",
+    "title": "Prescription Medication Use and Academic Performance Among Children With Current Attention-Deficit/Hyperactivity Disorder",
+    "section": "5.4 Secondary outcomes",
+    "text": "5.4 Secondary outcomes\n\nThe secondary models extend the primary analysis beyond average grade score. Taken together, they assess whether the medication association is also reflected in broader indicators of academic functioning, including high achievement, school-related difficulty, and grade repetition."
+  },
+  {
+    "objectID": "index.html#propensity-score-overlap",
+    "href": "index.html#propensity-score-overlap",
+    "title": "Prescription Medication Use and Academic Performance Among Children With Current Attention-Deficit/Hyperactivity Disorder",
+    "section": "5.5 Propensity-score overlap",
+    "text": "5.5 Propensity-score overlap\n\nThe propensity-score overlap plot is included as a diagnostic figure showing the extent to which medicated and non-medicated children occupy comparable regions of observed covariate space."
+  }
+]
